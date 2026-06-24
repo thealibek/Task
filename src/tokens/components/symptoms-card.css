@@ -1,0 +1,20 @@
+/**
+ * Component tokens — Symptoms selection card.
+ */
+:root {
+  --card-bg: var(--color-neutral-0);
+  --card-border: var(--color-border-primary);
+  --card-border-radius: var(--radius-lg);
+  --card-padding: var(--space-6);
+  --card-shadow: 0 4px 24px rgba(10, 13, 18, 0.08);
+  --card-max-width: 480px;
+
+  --card-title-font-size: var(--font-size-lg);
+  --card-title-font-weight: var(--font-weight-semibold);
+  --card-title-color: var(--color-neutral-900);
+  --card-title-line-height: var(--line-height-tight);
+
+  --card-subtitle-font-size: var(--font-size-sm);
+  --card-subtitle-color: var(--color-text-secondary-700);
+  --card-subtitle-line-height: var(--line-height-sm);
+}

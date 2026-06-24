@@ -1,0 +1,47 @@
+.card {
+  width: 100%;
+  max-width: var(--card-max-width);
+  padding: var(--card-padding);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-border-radius);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+}
+
+.header {
+  margin-bottom: var(--space-5);
+}
+
+.title {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-family-sans);
+  font-size: var(--card-title-font-size);
+  font-weight: var(--card-title-font-weight);
+  line-height: var(--card-title-line-height);
+  color: var(--card-title-color);
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--card-subtitle-font-size);
+  line-height: var(--card-subtitle-line-height);
+  color: var(--card-subtitle-color);
+}
+
+.pillGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.footer {
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-base-15);
+}
+
+.cta {
+  width: 100%;
+}

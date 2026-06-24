@@ -1,0 +1,62 @@
+FIGMA IMPORT — Selectable Pill + Mini UI
+=========================================
+
+Files in this folder:
+
+1. selectable-pill-layout.html
+   → 48 pills in 3 matrices (label only, radio+close, icon-only)
+   → 4 sizes × 4 states each (Default, Selected, Focus, Loading)
+
+2. mini-ui-card-layout.html
+   → Symptoms card with 6 pills + Primary CTA
+   → Second card: all pills unselected + disabled CTA
+
+
+HOW TO IMPORT INTO FIGMA
+------------------------
+
+Option A — html.to.design (recommended)
+1. Install plugin: https://html.to.design
+2. Open Figma → Plugins → html.to.design
+3. Upload HTML file OR paste file path / URL
+4. Import → all layers land on canvas with correct sizes
+5. Rename layers using data-figma-layer attributes already in HTML
+
+Option B — Open in browser + screenshot (quick & dirty)
+1. Double-click HTML file → opens in Chrome
+2. Screenshot or use Figma plugin "Screenshot to Figma"
+   (less accurate, not recommended for component work)
+
+Option C — Figma AI / Make
+1. Open HTML in browser
+2. Copy visible layout description to Figma AI prompt:
+   "Recreate this exact layout: 3 matrices of selectable pills..."
+
+
+AFTER IMPORT — YOUR NEXT STEPS
+-------------------------------
+1. Select all pills of same type → Create component
+2. Add variants: Size (sm/md/lg/xl), State, Config
+3. Replace flat frames with component instances
+4. Delete helper labels (sm, md, Default, Selected...)
+
+
+LAYER NAMING (already in HTML)
+------------------------------
+Each pill has data-figma-layer, e.g.:
+  Pill / sm / label-only / default
+  Pill / md / radio-close / selected
+  Pill / lg / icon-only / focus
+
+
+COLORS REFERENCE
+----------------
+Default bg:     #FFFFFF
+Default border: #8998A1
+Default text:   #6B7C88
+Selected bg:    #006AF9
+Selected text:  #FFFFFF
+Focus ring:     #B6E7A0 (2px)
+Primary button: #579FFF
+
+Font: DM Sans Semibold (600)

@@ -1,0 +1,88 @@
+/**
+ * Component tokens — Selectable Pill (Figma: Selecatble pill).
+ */
+:root {
+  --pill-font-family: var(--font-family-sans);
+  --pill-font-weight: var(--font-weight-medium);
+  --pill-border-radius: var(--radius-full);
+  --pill-border-width: var(--button-border-width);
+  --pill-transition: var(--button-transition);
+
+  /* Size: sm */
+  --pill-sm-min-height: 32px;
+  --pill-sm-padding-x: var(--space-4);
+  --pill-sm-padding-y: 6px;
+  --pill-sm-font-size: var(--button-sm-font-size);
+  --pill-sm-line-height: var(--button-sm-line-height);
+  --pill-sm-gap: var(--space-1);
+  --pill-sm-icon-size: var(--button-icon-size);
+  --pill-sm-icon-only-size: var(--pill-sm-min-height);
+  --pill-sm-skeleton-width: 108px;
+
+  /* Size: md */
+  --pill-md-min-height: var(--button-md-min-height);
+  --pill-md-padding-x: var(--button-md-padding-x);
+  --pill-md-padding-y: var(--button-md-padding-y);
+  --pill-md-font-size: var(--button-md-font-size);
+  --pill-md-line-height: var(--button-md-line-height);
+  --pill-md-gap: var(--space-1);
+  --pill-md-icon-size: var(--button-icon-size);
+  --pill-md-icon-only-size: var(--pill-md-min-height);
+  --pill-md-skeleton-width: 120px;
+
+  /* Size: lg */
+  --pill-lg-min-height: var(--button-lg-min-height);
+  --pill-lg-padding-x: var(--button-lg-padding-x);
+  --pill-lg-padding-y: var(--button-lg-padding-y);
+  --pill-lg-font-size: var(--button-lg-font-size);
+  --pill-lg-line-height: var(--button-lg-line-height);
+  --pill-lg-gap: var(--button-gap-lg);
+  --pill-lg-icon-size: var(--button-icon-size);
+  --pill-lg-icon-only-size: var(--pill-lg-min-height);
+  --pill-lg-skeleton-width: 128px;
+
+  /* Size: xl */
+  --pill-xl-min-height: var(--button-xl-min-height);
+  --pill-xl-padding-x: var(--button-xl-padding-x);
+  --pill-xl-padding-y: var(--button-xl-padding-y);
+  --pill-xl-font-size: var(--button-xl-font-size);
+  --pill-xl-line-height: var(--button-xl-line-height);
+  --pill-xl-gap: var(--button-gap-lg);
+  --pill-xl-icon-size: var(--button-icon-size);
+  --pill-xl-icon-only-size: var(--pill-xl-min-height);
+  --pill-xl-skeleton-width: 136px;
+
+  /* Outline — default */
+  --pill-bg: var(--color-neutral-0);
+  --pill-border: var(--color-border-primary);
+  --pill-text: var(--color-text-secondary-700);
+  --pill-bg-hover: var(--color-bg-primary-hover);
+  --pill-text-hover: var(--color-text-secondary-hover);
+
+  /* Soft variant */
+  --pill-soft-bg: var(--color-base-15);
+  --pill-soft-border: transparent;
+  --pill-soft-bg-hover: var(--color-bg-primary-hover);
+
+  /* Selected */
+  --pill-selected-bg: var(--color-primary-600);
+  --pill-selected-bg-hover: var(--color-primary-400);
+  --pill-selected-border: var(--color-primary-600);
+  --pill-selected-text: var(--color-text-white);
+
+  /* Disabled */
+  --pill-disabled-bg: var(--color-bg-disabled);
+  --pill-disabled-text: var(--color-fg-disabled);
+  --pill-disabled-border: transparent;
+
+  /* Focus */
+  --pill-focus-ring: var(--color-focus-ring);
+  --pill-focus-shadow-xs: var(--button-shadow-xs);
+  --pill-focus-skeuomorphic:
+    inset 0 -2px 0 var(--color-shadow-skeuomorphic-inner),
+    inset 0 0 0 1px var(--color-shadow-skeuomorphic-inner-border);
+
+  /* Skeleton */
+  --pill-skeleton-from: var(--color-base-15);
+  --pill-skeleton-to: var(--color-bg-secondary-hover);
+}

@@ -1,0 +1,15 @@
+/**
+ * Semantic tokens — purpose-driven aliases over primitives.
+ */
+:root {
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-text-secondary-700);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-text-disabled: var(--color-fg-disabled);
+
+  --color-surface-default: var(--color-neutral-0);
+  --color-surface-subtle: var(--color-neutral-50);
+
+  --color-border-default: var(--color-border-primary);
+  --color-border-focus: var(--color-focus-ring);
+}

@@ -1,0 +1,1 @@
+export { SymptomsCard } from './SymptomsCard'

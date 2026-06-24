@@ -1,0 +1,151 @@
+.showcase {
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+.header {
+  max-width: 1200px;
+  margin: 0 auto var(--space-8);
+}
+
+.title {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-family-sans);
+  font-size: 32px;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+}
+
+/* Hierarchy sections */
+.hierarchySection {
+  margin-bottom: var(--space-8);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-default);
+}
+
+.hierarchySection.onBrandSection {
+  background: var(--color-primary-600);
+  border-color: transparent;
+}
+
+.hierarchyTitle {
+  margin: 0 0 var(--space-5);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.onBrandSection .hierarchyTitle {
+  color: var(--color-text-white);
+}
+
+/* Full matrix */
+.matrixScroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.matrix {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 1280px;
+}
+
+.matrixHeader,
+.matrixRow {
+  display: grid;
+  grid-template-columns:
+    80px
+    repeat(4, minmax(180px, max-content))
+    24px
+    repeat(4, minmax(52px, max-content));
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.matrixHeader {
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border-primary);
+}
+
+.onBrandSection .matrixHeader {
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.stateColHeader,
+.sizeColHeader {
+  font-family: var(--font-family-sans);
+  font-size: 11px;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.onBrandSection .stateColHeader,
+.onBrandSection .sizeColHeader {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.sizeColHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.iconOnlyBadge {
+  font-size: 9px;
+  font-weight: var(--font-weight-medium);
+  text-transform: lowercase;
+  letter-spacing: 0;
+  opacity: 0.75;
+}
+
+.stateLabel {
+  font-family: var(--font-family-sans);
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.onBrandSection .stateLabel {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.dividerCol {
+  width: 1px;
+  height: 100%;
+  min-height: 32px;
+  margin: 0 auto;
+  background: var(--color-border-primary);
+}
+
+.onBrandSection .dividerCol {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 52px;
+  overflow: visible;
+}
+
+.cellIconOnly {
+  justify-content: center;
+}

@@ -1,0 +1,193 @@
+.pill {
+  gap: var(--pill-gap) !important;
+  width: fit-content;
+  max-width: 100%;
+  border-style: solid;
+  border-width: var(--pill-border-width);
+  border-radius: var(--pill-border-radius) !important;
+  min-height: var(--pill-min-height) !important;
+  padding: var(--pill-padding-y) var(--pill-padding-x) !important;
+  font-size: var(--pill-font-size);
+  font-weight: var(--pill-font-weight);
+  line-height: var(--pill-line-height);
+  box-shadow: none;
+}
+
+.sm {
+  --pill-min-height: var(--pill-sm-min-height);
+  --pill-padding-x: var(--pill-sm-padding-x);
+  --pill-padding-y: var(--pill-sm-padding-y);
+  --pill-font-size: var(--pill-sm-font-size);
+  --pill-line-height: var(--pill-sm-line-height);
+  --pill-gap: var(--pill-sm-gap);
+  --pill-icon-size: var(--pill-sm-icon-size);
+  --pill-skeleton-width: var(--pill-sm-skeleton-width);
+  --pill-icon-only-size: var(--pill-sm-icon-only-size);
+}
+
+.md {
+  --pill-min-height: var(--pill-md-min-height);
+  --pill-padding-x: var(--pill-md-padding-x);
+  --pill-padding-y: var(--pill-md-padding-y);
+  --pill-font-size: var(--pill-md-font-size);
+  --pill-line-height: var(--pill-md-line-height);
+  --pill-gap: var(--pill-md-gap);
+  --pill-icon-size: var(--pill-md-icon-size);
+  --pill-skeleton-width: var(--pill-md-skeleton-width);
+  --pill-icon-only-size: var(--pill-md-icon-only-size);
+}
+
+.lg {
+  --pill-min-height: var(--pill-lg-min-height);
+  --pill-padding-x: var(--pill-lg-padding-x);
+  --pill-padding-y: var(--pill-lg-padding-y);
+  --pill-font-size: var(--pill-lg-font-size);
+  --pill-line-height: var(--pill-lg-line-height);
+  --pill-gap: var(--pill-lg-gap);
+  --pill-icon-size: var(--pill-lg-icon-size);
+  --pill-skeleton-width: var(--pill-lg-skeleton-width);
+  --pill-icon-only-size: var(--pill-lg-icon-only-size);
+}
+
+.xl {
+  --pill-min-height: var(--pill-xl-min-height);
+  --pill-padding-x: var(--pill-xl-padding-x);
+  --pill-padding-y: var(--pill-xl-padding-y);
+  --pill-font-size: var(--pill-xl-font-size);
+  --pill-line-height: var(--pill-xl-line-height);
+  --pill-gap: var(--pill-xl-gap);
+  --pill-icon-size: var(--pill-xl-icon-size);
+  --pill-skeleton-width: var(--pill-xl-skeleton-width);
+  --pill-icon-only-size: var(--pill-xl-icon-only-size);
+}
+
+.iconOnly {
+  width: var(--pill-icon-only-size) !important;
+  min-width: var(--pill-icon-only-size) !important;
+  height: var(--pill-icon-only-size) !important;
+  min-height: var(--pill-icon-only-size) !important;
+  padding: 0 !important;
+}
+
+.iconOnly.skeleton {
+  width: var(--pill-icon-only-size);
+  min-width: var(--pill-icon-only-size);
+}
+
+.pillIcon {
+  flex-shrink: 0;
+  width: var(--pill-icon-size);
+  height: var(--pill-icon-size);
+}
+
+.pillIconMuted {
+  opacity: 0.55;
+}
+
+/* Outline variant (default) */
+.outline {
+  background-color: var(--pill-bg);
+  border-color: var(--pill-border);
+  color: var(--pill-text);
+}
+
+.outline:hover:not(:disabled):not([aria-disabled='true']):not(.selected):not(.disabled) {
+  background-color: var(--pill-bg-hover);
+  color: var(--pill-text-hover);
+}
+
+/* Soft variant */
+.soft {
+  background-color: var(--pill-soft-bg);
+  border-color: var(--pill-soft-border);
+  color: var(--pill-text);
+}
+
+.soft:hover:not(:disabled):not([aria-disabled='true']):not(.selected):not(.disabled) {
+  background-color: var(--pill-soft-bg-hover);
+  color: var(--pill-text-hover);
+}
+
+/* Shared selected state */
+.selected {
+  background-color: var(--pill-selected-bg);
+  border-color: var(--pill-selected-border);
+  color: var(--pill-selected-text);
+}
+
+.selected:hover:not(:disabled):not([aria-disabled='true']):not(.disabled) {
+  background-color: var(--pill-selected-bg-hover);
+  color: var(--pill-selected-text);
+}
+
+.disabled {
+  background-color: var(--pill-disabled-bg);
+  border-color: var(--pill-disabled-border);
+  color: var(--pill-disabled-text);
+  opacity: 0.85;
+  cursor: not-allowed;
+}
+
+.loading {
+  cursor: wait;
+  opacity: 0.85;
+}
+
+.pillSpinner {
+  animation: pill-spin 0.8s linear infinite;
+}
+
+@keyframes pill-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.pill:focus-visible:not(.selected):not(.disabled) {
+  box-shadow:
+    var(--pill-focus-shadow-xs),
+    0 0 0 2px var(--pill-focus-ring),
+    var(--pill-focus-skeuomorphic);
+}
+
+.selected:focus-visible:not(.disabled) {
+  box-shadow: 0 0 0 2px var(--pill-focus-ring);
+}
+
+/* Showcase force-state helpers */
+.forceFocusDefault {
+  box-shadow:
+    var(--pill-focus-shadow-xs),
+    0 0 0 2px var(--pill-focus-ring),
+    var(--pill-focus-skeuomorphic);
+}
+
+.forceFocusSelected {
+  box-shadow: 0 0 0 2px var(--pill-focus-ring);
+}
+
+/* Skeleton placeholder */
+.skeleton {
+  display: inline-block;
+  width: fit-content;
+  min-width: var(--pill-skeleton-width);
+  min-height: var(--pill-min-height);
+  border-radius: var(--pill-border-radius);
+  background: linear-gradient(
+    90deg,
+    var(--pill-skeleton-from) 0%,
+    var(--pill-skeleton-to) 50%,
+    var(--pill-skeleton-from) 100%
+  );
+  background-size: 200% 100%;
+  animation: pill-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes pill-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}

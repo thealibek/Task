@@ -1,0 +1,35 @@
+.app {
+  min-height: 100vh;
+  background: var(--color-surface-subtle);
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-6);
+  border-bottom: 1px solid var(--color-border-primary);
+  background: var(--color-surface-default);
+}
+
+.navLink {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  background: transparent;
+  cursor: pointer;
+  transition: var(--button-transition);
+}
+
+.navLink:hover {
+  background: var(--color-bg-primary-hover);
+  color: var(--color-text-secondary-hover);
+}
+
+.navLink.active {
+  background: var(--color-primary-600);
+  color: var(--color-text-white);
+}

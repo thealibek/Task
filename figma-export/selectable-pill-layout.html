@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selectable Pill — Figma Layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 48px;
+        background: #faf9f7;
+        color: #1a1714;
+        font-family: 'DM Sans', system-ui, sans-serif;
+      }
+
+      .page {
+        width: 1200px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #8998a1;
+        border-radius: 12px;
+        padding: 32px;
+      }
+
+      .page-title {
+        margin: 0 0 8px;
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+
+      .page-subtitle {
+        margin: 0 0 32px;
+        font-size: 16px;
+        color: #6b7c88;
+      }
+
+      .section {
+        margin-bottom: 48px;
+        padding: 20px;
+        border: 1px solid #8998a1;
+        border-radius: 12px;
+      }
+
+      .section-title {
+        margin: 0 0 20px;
+        font-size: 18px;
+        font-weight: 600;
+      }
+
+      .matrix-title {
+        margin: 0 0 16px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .matrix {
+        display: grid;
+        grid-template-columns: 88px repeat(4, max-content);
+        gap: 16px 24px;
+        align-items: center;
+      }
+
+      .matrix-header {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #6b7c88;
+      }
+
+      .matrix-row-label {
+        font-size: 12px;
+        font-weight: 500;
+        color: #6b7c88;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #8998a1;
+        border-radius: 9999px;
+        background: #ffffff;
+        color: #6b7c88;
+        font-family: 'DM Sans', system-ui, sans-serif;
+        font-weight: 600;
+        white-space: nowrap;
+        width: fit-content;
+      }
+
+      .pill--default {
+        background: #ffffff;
+        border-color: #8998a1;
+        color: #6b7c88;
+      }
+
+      .pill--selected {
+        background: #006af9;
+        border-color: #006af9;
+        color: #ffffff;
+      }
+
+      .pill--focus {
+        background: #006af9;
+        border-color: #006af9;
+        color: #ffffff;
+        box-shadow: 0 0 0 2px #b6e7a0;
+      }
+
+      .pill--loading {
+        background: #ffffff;
+        border-color: #8998a1;
+        color: #6b7c88;
+        opacity: 0.85;
+      }
+
+      .pill--sm {
+        min-height: 32px;
+        padding: 6px 16px;
+        font-size: 14px;
+        line-height: 20px;
+        gap: 4px;
+      }
+
+      .pill--md {
+        min-height: 40px;
+        padding: 10px 14px;
+        font-size: 14px;
+        line-height: 20px;
+        gap: 4px;
+      }
+
+      .pill--lg {
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 16px;
+        line-height: 24px;
+        gap: 6px;
+      }
+
+      .pill--xl {
+        min-height: 48px;
+        padding: 12px 18px;
+        font-size: 16px;
+        line-height: 24px;
+        gap: 6px;
+      }
+
+      .pill--icon-only {
+        padding: 0;
+      }
+
+      .pill--icon-only.pill--sm {
+        width: 32px;
+        height: 32px;
+        min-height: 32px;
+      }
+
+      .pill--icon-only.pill--md {
+        width: 40px;
+        height: 40px;
+        min-height: 40px;
+      }
+
+      .pill--icon-only.pill--lg {
+        width: 44px;
+        height: 44px;
+        min-height: 44px;
+      }
+
+      .pill--icon-only.pill--xl {
+        width: 48px;
+        height: 48px;
+        min-height: 48px;
+      }
+
+      .icon {
+        flex-shrink: 0;
+        display: block;
+      }
+
+      .icon--16 {
+        width: 16px;
+        height: 16px;
+      }
+
+      .icon--20 {
+        width: 20px;
+        height: 20px;
+      }
+
+      .label {
+        padding: 0 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" data-figma-layer="Selectable Pill / Showcase">
+      <h1 class="page-title" data-figma-layer="Title">Selectable Pill</h1>
+      <p class="page-subtitle" data-figma-layer="Subtitle">
+        Layout for Figma import — label only, radio + close, icon-only
+      </p>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- SECTION 1: Label only                                      -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section class="section" data-figma-layer="Section / Label only">
+        <h2 class="section-title">States</h2>
+        <h3 class="matrix-title">Label only</h3>
+
+        <div class="matrix" data-figma-layer="Matrix / Label only">
+          <div></div>
+          <div class="matrix-header">sm</div>
+          <div class="matrix-header">md</div>
+          <div class="matrix-header">lg</div>
+          <div class="matrix-header">xl</div>
+
+          <!-- Default -->
+          <div class="matrix-row-label">Default</div>
+          <div class="pill pill--sm pill--default" data-figma-layer="Pill / sm / label-only / default"><span class="label">Brain fog</span></div>
+          <div class="pill pill--md pill--default" data-figma-layer="Pill / md / label-only / default"><span class="label">Brain fog</span></div>
+          <div class="pill pill--lg pill--default" data-figma-layer="Pill / lg / label-only / default"><span class="label">Brain fog</span></div>
+          <div class="pill pill--xl pill--default" data-figma-layer="Pill / xl / label-only / default"><span class="label">Brain fog</span></div>
+
+          <!-- Selected -->
+          <div class="matrix-row-label">Selected</div>
+          <div class="pill pill--sm pill--selected" data-figma-layer="Pill / sm / label-only / selected"><span class="label">Brain fog</span></div>
+          <div class="pill pill--md pill--selected" data-figma-layer="Pill / md / label-only / selected"><span class="label">Brain fog</span></div>
+          <div class="pill pill--lg pill--selected" data-figma-layer="Pill / lg / label-only / selected"><span class="label">Brain fog</span></div>
+          <div class="pill pill--xl pill--selected" data-figma-layer="Pill / xl / label-only / selected"><span class="label">Brain fog</span></div>
+
+          <!-- Focus -->
+          <div class="matrix-row-label">Focus</div>
+          <div class="pill pill--sm pill--focus" data-figma-layer="Pill / sm / label-only / focus"><span class="label">Brain fog</span></div>
+          <div class="pill pill--md pill--focus" data-figma-layer="Pill / md / label-only / focus"><span class="label">Brain fog</span></div>
+          <div class="pill pill--lg pill--focus" data-figma-layer="Pill / lg / label-only / focus"><span class="label">Brain fog</span></div>
+          <div class="pill pill--xl pill--focus" data-figma-layer="Pill / xl / label-only / focus"><span class="label">Brain fog</span></div>
+
+          <!-- Loading -->
+          <div class="matrix-row-label">Loading</div>
+          <div class="pill pill--sm pill--loading" data-figma-layer="Pill / sm / label-only / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--md pill--loading" data-figma-layer="Pill / md / label-only / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--lg pill--loading" data-figma-layer="Pill / lg / label-only / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--xl pill--loading" data-figma-layer="Pill / xl / label-only / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- SECTION 2: Radio + close                                     -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section class="section" data-figma-layer="Section / Radio + close">
+        <h3 class="matrix-title">Radio left + close right when selected</h3>
+
+        <div class="matrix" data-figma-layer="Matrix / Radio + close">
+          <div></div>
+          <div class="matrix-header">sm</div>
+          <div class="matrix-header">md</div>
+          <div class="matrix-header">lg</div>
+          <div class="matrix-header">xl</div>
+
+          <!-- Default -->
+          <div class="matrix-row-label">Default</div>
+          <div class="pill pill--sm pill--default" data-figma-layer="Pill / sm / radio-close / default">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--md pill--default" data-figma-layer="Pill / md / radio-close / default">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--lg pill--default" data-figma-layer="Pill / lg / radio-close / default">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--xl pill--default" data-figma-layer="Pill / xl / radio-close / default">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+
+          <!-- Selected -->
+          <div class="matrix-row-label">Selected</div>
+          <div class="pill pill--sm pill--selected" data-figma-layer="Pill / sm / radio-close / selected">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--md pill--selected" data-figma-layer="Pill / md / radio-close / selected">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--lg pill--selected" data-figma-layer="Pill / lg / radio-close / selected">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--xl pill--selected" data-figma-layer="Pill / xl / radio-close / selected">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+
+          <!-- Focus -->
+          <div class="matrix-row-label">Focus</div>
+          <div class="pill pill--sm pill--focus" data-figma-layer="Pill / sm / radio-close / focus">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--md pill--focus" data-figma-layer="Pill / md / radio-close / focus">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--lg pill--focus" data-figma-layer="Pill / lg / radio-close / focus">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--xl pill--focus" data-figma-layer="Pill / xl / radio-close / focus">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Brain fog</span>
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+
+          <!-- Loading -->
+          <div class="matrix-row-label">Loading</div>
+          <div class="pill pill--sm pill--loading" data-figma-layer="Pill / sm / radio-close / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--md pill--loading" data-figma-layer="Pill / md / radio-close / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--lg pill--loading" data-figma-layer="Pill / lg / radio-close / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+          <div class="pill pill--xl pill--loading" data-figma-layer="Pill / xl / radio-close / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="label">Brain fog</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <!-- SECTION 3: Icon only                                         -->
+      <!-- ═══════════════════════════════════════════════════════════ -->
+      <section class="section" data-figma-layer="Section / Icon only">
+        <h3 class="matrix-title">Icon only</h3>
+
+        <div class="matrix" data-figma-layer="Matrix / Icon only">
+          <div></div>
+          <div class="matrix-header">sm</div>
+          <div class="matrix-header">md</div>
+          <div class="matrix-header">lg</div>
+          <div class="matrix-header">xl</div>
+
+          <!-- Default -->
+          <div class="matrix-row-label">Default</div>
+          <div class="pill pill--sm pill--icon-only pill--default" data-figma-layer="Pill / sm / icon-only / default">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+          </div>
+          <div class="pill pill--md pill--icon-only pill--default" data-figma-layer="Pill / md / icon-only / default">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+          </div>
+          <div class="pill pill--lg pill--icon-only pill--default" data-figma-layer="Pill / lg / icon-only / default">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+          </div>
+          <div class="pill pill--xl pill--icon-only pill--default" data-figma-layer="Pill / xl / icon-only / default">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.33"/></svg>
+          </div>
+
+          <!-- Selected -->
+          <div class="matrix-row-label">Selected</div>
+          <div class="pill pill--sm pill--icon-only pill--selected" data-figma-layer="Pill / sm / icon-only / selected">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--md pill--icon-only pill--selected" data-figma-layer="Pill / md / icon-only / selected">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--lg pill--icon-only pill--selected" data-figma-layer="Pill / lg / icon-only / selected">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--xl pill--icon-only pill--selected" data-figma-layer="Pill / xl / icon-only / selected">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <!-- Focus -->
+          <div class="matrix-row-label">Focus</div>
+          <div class="pill pill--sm pill--icon-only pill--focus" data-figma-layer="Pill / sm / icon-only / focus">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--md pill--icon-only pill--focus" data-figma-layer="Pill / md / icon-only / focus">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--lg pill--icon-only pill--focus" data-figma-layer="Pill / lg / icon-only / focus">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pill pill--xl pill--icon-only pill--focus" data-figma-layer="Pill / xl / icon-only / focus">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <!-- Loading -->
+          <div class="matrix-row-label">Loading</div>
+          <div class="pill pill--sm pill--icon-only pill--loading" data-figma-layer="Pill / sm / icon-only / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--md pill--icon-only pill--loading" data-figma-layer="Pill / md / icon-only / loading">
+            <svg class="icon icon--16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--lg pill--icon-only pill--loading" data-figma-layer="Pill / lg / icon-only / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pill pill--xl pill--icon-only pill--loading" data-figma-layer="Pill / xl / icon-only / loading">
+            <svg class="icon icon--20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.3"/><path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
